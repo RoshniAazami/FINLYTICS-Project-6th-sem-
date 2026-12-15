@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FINLYTICS - Add Category</title>
+    <link rel="stylesheet" href="dashboard.css">
+
+    <style>
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 20px;
+            max-width: 420px;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            color: #1f3d2f;
+        }
+
+        .form-input {
+            padding: 12px 14px;
+            border: 1px solid #cfd8d3;
+            border-radius: 8px;
+            font-size: 15px;
+            background: #fff;
+            outline: none;
+        }
+
+        .form-input:focus {
+            border-color: #2e7d5b;
+            box-shadow: 0 0 0 3px rgba(46, 125, 91, 0.15);
+        }
+
+        .form-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-top: 10px;
+        }
+
+        .cancel-link {
+            color: #666;
+            text-decoration: none;
+        }
+
+        .cancel-link:hover {
+            text-decoration: underline;
+        }
+
+        .form-message {
+            margin-top: 14px;
+            color: #c0392b;
+        }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">FINLYTICS</div>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="transactions.html">Transactions</a>
+            <a href="income.html">Income</a>
+            <a href="expenses.html">Expenses</a>
+            <a href="vault.html">Vault</a>
+            <a href="loan.html">Loans</a>
+            <a href="categories.html" class="active">Categories</a>
+            <a href="reports.html">Reports</a>
+        </nav>
+        <a href="logout.html" class="logout-link">Logout</a>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Add Category</h1>
+                <p>Create a custom income or expense category</p>
+            </div>
+        </header>
+
+        <section class="transactions-card">
+
+            <div class="form-group">
+                <label for="categoryName">Category Name</label>
+                <input type="text" id="categoryName" class="form-input" placeholder="e.g. Gym">
+            </div>
+
+            <div class="form-group">
+                <label for="categoryType">Type</label>
+                <select id="categoryType" class="form-input">
+                    <option value="expense">Expense</option>
+                    <option value="income">Income</option>
+                </select>
+            </div>
+
+            <div class="form-actions">
+                <button id="saveCategoryBtn" class="transactions-btn">Save Category</button>
+                <a href="categories.html" class="cancel-link">Cancel</a>
+            </div>
+
+            <p id="message" class="form-message"></p>
+
+        </section>
+
+    </main>
+
+    <script src="api.js"></script>
+    <script src="add-categories.js"></script>
+</body>
+</html>

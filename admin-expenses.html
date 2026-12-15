@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Expenses</title>
+
+    <link rel="stylesheet" href="admin-dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+
+            <a href="admin-dashboard.html">
+                Dashboard
+            </a>
+            <a href="admin-users.html">
+                Users
+            </a>
+
+            <a href="admin-transactions.html">
+                Transactions
+            </a>
+            <a href="admin-income.html">
+                Income
+            </a>
+
+            <a href="admin-expenses.html" class="active">
+                Expenses
+            </a>
+            <a href="admin-loan.html">
+                Loans
+            </a>
+
+
+            <a href="admin-categories.html">
+                Categories
+            </a>
+
+            <a href="admin-reports.html">
+                Reports
+            </a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Expenses</h1>
+
+                <p>
+                    Manage your expense records
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- Summary -->
+        <section class="summary-cards">
+
+            <div class="summary-card">
+
+                <p>Total Expenses</p>
+
+                <h2 id="totalExpenses">
+                    Rs. 0
+                </h2>
+
+                <span>This month</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Expense Table -->
+        <section class="transactions-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Expense Records</h2>
+
+                    <p>
+                        Your expense history
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>User</th>
+                            <th>Date</th>
+                            <th>Category</th>
+                            <th>Description</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+
+
+                    <tbody id="expenseTable">
+
+                        <tr>
+
+                            <td>--</td>
+
+                            <td>No expense records yet</td>
+
+                            <td>--</td>
+
+                            <td>Rs. 0</td>
+
+                            <td>--</td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="admin-api.js"></script>
+    <script src="admin-expenses.js"></script>
+
+</body>
+
+</html>

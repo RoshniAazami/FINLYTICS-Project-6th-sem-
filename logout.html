@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Logout</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="api.js"></script>
+    <script>
+        // JavaScript can't delete the httpOnly login cookie, so ask the server to
+        async function logoutUser() {
+            await api("/logout", {}).catch(() => {});
+            localStorage.removeItem("userName");
+            localStorage.removeItem("userRole");
+            window.location.href = "login.html";
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <div class="auth-container">
+
+        <div class="auth-box">
+
+            <h1>FINLYTICS</h1>
+
+            <h2>Logout</h2>
+
+            <p>
+                Are you sure you want to logout?
+            </p>
+
+            <button
+                type="button"
+                class="logout-button"
+                onclick="logoutUser()">
+                Logout
+            </button>
+
+            <br><br>
+
+            <a
+                href="dashboard.html"
+                class="back-link">
+                Go Back
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

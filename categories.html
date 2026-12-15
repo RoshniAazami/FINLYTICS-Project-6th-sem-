@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Categories</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="transactions.html">
+                Transactions
+            </a>
+
+            <a href="income.html">
+                Income
+            </a>
+
+            <a href="expenses.html">
+                Expenses
+            </a>
+            <a href="vault.html">Vault</a>
+            <a href="loan.html">
+                Loans
+            </a>
+
+            <a href="categories.html" class="active">
+                Categories
+            </a>
+
+            <a href="reports.html">
+                Reports
+            </a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Page Header -->
+        <header class="topbar">
+
+            <div>
+
+                <h1>Categories</h1>
+
+                <p>
+                    Manage your income and expense categories
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- Add Category -->
+        <section class="quick-actions">
+
+            <a href="add-categories.html"
+                class="transactions-btn">
+
+                + Add Category
+
+            </a>
+
+        </section>
+
+
+        <!-- Category Summary Cards -->
+        <section class="summary-cards">
+
+            <!-- Food -->
+            <div class="summary-card">
+
+                <p>Food</p>
+
+                <h2>
+                    0
+                </h2>
+
+                <span>
+                    Transactions
+                </span>
+
+            </div>
+
+
+            <!-- Travel -->
+            <div class="summary-card">
+
+                <p>Travel</p>
+
+                <h2>
+                    0
+                </h2>
+
+                <span>
+                    Transactions
+                </span>
+
+            </div>
+
+
+            <!-- Bills -->
+            <div class="summary-card">
+
+                <p>Bills</p>
+
+                <h2>
+                    0
+                </h2>
+
+                <span>
+                    Transactions
+                </span>
+
+            </div>
+
+
+            <!-- Shopping -->
+            <div class="summary-card">
+
+                <p>Shopping</p>
+
+                <h2>
+                    0
+                </h2>
+
+                <span>
+                    Transactions
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Category Table -->
+        <section class="transactions-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Category List</h2>
+
+                    <p>
+                        Manage your financial categories
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Table Container -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Category Name</th>
+
+                            <th>Type</th>
+
+                            <th>Transactions</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <!-- Rows populated by categories.js -->
+                    <tbody id="categoryTable">
+
+                        <tr>
+
+                            <td colspan="4">
+                                Loading categories...
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="api.js"></script>
+    <script src="categories.js"></script>
+
+</body>
+
+</html>

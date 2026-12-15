@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin-dashboard.css">
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+
+            <a href="admin-dashboard.html" class="active">
+                Dashboard
+            </a>
+
+            <a href="admin-users.html">
+                Users
+            </a>
+
+            <a href="admin-transactions.html">
+                Transactions
+            </a>
+
+            <a href="admin-income.html">
+                Income
+            </a>
+
+            <a href="admin-expenses.html">
+                Expenses
+            </a>
+            <a href="admin-loan.html">
+                Loans
+            </a>
+
+            <a href="admin-categories.html">
+                Categories
+            </a>
+
+            <a href="admin-reports.html">
+                Reports
+            </a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+
+            <div>
+                <h1>Admin Dashboard</h1>
+
+                <p>
+                    Manage FINLYTICS system and users
+                </p>
+            </div>
+
+            <div class="admin-profile">
+                <span>Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- Summary Cards -->
+        <section class="summary-cards">
+
+            <div class="summary-card">
+
+                <p>Total Users</p>
+
+                <h2 id="totalUsers">
+                    0
+                </h2>
+
+                <span>Registered users</span>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <p>Total Transactions</p>
+
+                <h2 id="totalTransactions">
+                    0
+                </h2>
+
+                <span>All transactions</span>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <p>Total Income</p>
+
+                <h2 id="totalIncome">
+                    Rs. 0
+                </h2>
+
+                <span>System income</span>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <p>Total Expenses</p>
+
+                <h2 id="totalExpenses">
+                    Rs. 0
+                </h2>
+
+                <span>System expenses</span>
+
+            </div>
+
+        </section>
+        <!-- CHART SECTION -->
+
+        <section class="charts">
+
+            <div class="chart-card">
+
+                <div class="card-header">
+
+                    <h2>
+                        Income vs Expenses
+                    </h2>
+
+                    <select id="monthSelect">
+
+                        <option> January </option>
+
+                        <option>February </option>
+
+                        <option>
+                            March
+                        </option>
+
+                        <option>
+                            April
+                        </option>
+
+                        <option>
+                            May
+                        </option>
+
+                        <option>
+                            June
+                        </option>
+
+                        <option>
+                            July
+                        </option>
+
+                        <option>
+                            August
+                        </option>
+
+                        <option>
+                            September
+                        </option>
+
+                        <option>
+                            October
+                        </option>
+
+                        <option>
+                            November
+                        </option>
+
+                        <option>
+                            December
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="chart-placeholder">
+
+                    <div class="bar income-bar">Income</div>
+
+                    <div class="bar expense-bar">Expense</div>
+                    <div class="bar expense-bar" id="loanBar">Loan</div>
+
+                </div>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <div class="card-header">
+
+                    <h2>
+                        Expense Categories
+                    </h2>
+
+                </div>
+
+                <div class="category-chart">
+
+                    <div class="category-item">
+
+                        <span>Food</span>
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-fill"
+                                style="width: 70%;">
+                            </div>
+
+                        </div>
+
+                        <span>70%</span>
+
+                    </div>
+
+
+                    <div class="category-item">
+
+                        <span>Travel</span>
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-fill"
+                                style="width: 45%;">
+                            </div>
+
+                        </div>
+
+                        <span>45%</span>
+
+                    </div>
+
+
+                    <div class="category-item">
+
+                        <span>Bills</span>
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-fill"
+                                style="width: 55%;">
+                            </div>
+
+                        </div>
+
+                        <span>55%</span>
+
+                    </div>
+
+
+                    <div class="category-item">
+
+                        <span>Shopping</span>
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-fill"
+                                style="width: 30%;">
+                            </div>
+
+                        </div>
+
+                        <span>30%</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Management Section -->
+        <section class="management-section">
+
+            <div class="section-card">
+
+                <div class="card-header">
+
+                    <div>
+                        <h2>User Management</h2>
+
+                        <p>
+                            Manage registered users
+                        </p>
+                    </div>
+
+                    <a href="#" class="view-button">
+                        View All
+                    </a>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Name</th>
+
+                                <th>Email</th>
+
+                                <th>Role</th>
+
+                                <th>Status</th>
+
+                                <th>Action</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="userTable">
+
+                            <tr>
+
+                                <td>
+                                    No users yet
+                                </td>
+
+                                <td>
+                                    --
+                                </td>
+
+                                <td>
+                                    --
+                                </td>
+
+                                <td>
+                                    --
+                                </td>
+
+                                <td>
+                                    --
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- System Overview -->
+            <div class="section-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>
+                            System Overview
+                        </h2>
+
+                        <p>
+                            Financial activity
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="overview-item">
+
+                    <div class="overview-text">
+
+                        <span>
+                            Income
+                        </span>
+
+                        <strong>
+                            Rs. 0
+                        </strong>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-fill income-progress">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="overview-item">
+
+                    <div class="overview-text">
+
+                        <span>
+                            Expenses
+                        </span>
+
+                        <strong>
+                            Rs. 0
+                        </strong>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-fill expense-progress">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="overview-item">
+
+                    <div class="overview-text">
+
+                        <span>
+                            Transactions
+                        </span>
+
+                        <strong>
+                            0
+                        </strong>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-fill transaction-progress">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recent Transactions -->
+        <section class="section-card transactions-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Recent Transactions
+                    </h2>
+
+                    <p>
+                        Latest financial records
+                    </p>
+
+                </div>
+
+                <a href="#" class="view-button">
+                    View All
+                </a>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Date</th>
+
+                            <th>User</th>
+
+                            <th>Description</th>
+
+                            <th>Type</th>
+
+                            <th>Amount</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="transactionTable">
+
+                        <tr>
+
+                            <td>--</td>
+
+                            <td>--</td>
+
+                            <td>No transactions yet</td>
+
+                            <td>--</td>
+
+                            <td>Rs. 0</td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="admin-api.js"></script>
+    <script src="admin-dashboard.js"></script>
+    <script src="charts.js"></script>
+
+</body>
+
+</html>

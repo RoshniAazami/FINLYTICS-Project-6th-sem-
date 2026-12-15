@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Add Income</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="transactions.html">
+                Transactions
+            </a>
+
+            <a href="income.html" class="active">
+                Income
+            </a>
+
+            <a href="expenses.html">
+                Expenses
+            </a>
+            <a href="vault.html">Vault</a>
+            <a href="loan.html"> Loans</a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="reports.html">
+                Reports
+            </a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <!-- HEADER -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>
+                    Add Income
+                </h1>
+
+                <p>
+                    Add a new income record
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- INCOME FORM -->
+
+        <section class="section-card">
+
+            <form id="incomeForm">
+
+                <!-- DESCRIPTION -->
+
+                <label for="description">
+                    Description
+                </label>
+
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="Enter income description"
+                    required>
+
+
+                <!-- AMOUNT -->
+
+                <label for="amount">
+                    Amount
+                </label>
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter amount"
+                    min="1"
+                    required>
+
+
+                <!-- DATE -->
+
+                <label for="date">
+                    Date
+                </label>
+
+                <input
+                    type="date"
+                    id="date"
+                    required>
+
+
+                <!-- CATEGORY -->
+
+                <label for="category">
+                    Category
+                </label>
+
+                <select id="category" required>
+
+                    <option value="">
+                        Select Category
+                    </option>
+
+                    <option value="Salary">
+                        Salary
+                    </option>
+
+                    <option value="Business">
+                        Business
+                    </option>
+
+                    <option value="Freelance">
+                        Freelance
+                    </option>
+
+                    <option value="Bonus">
+                        Bonus
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <!-- SAVE BUTTON -->
+
+                <button
+                    type="submit"
+                    class="income-btn">
+
+                    Save Income
+
+                </button>
+
+
+                <!-- MESSAGE -->
+
+                <p id="message"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="api.js"></script>
+    <script src="add-transactions.js"></script>
+    <script src="load-categories.js"></script>
+
+</body>
+
+</html>

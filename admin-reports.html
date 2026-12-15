@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Reports</title>
+
+    <link rel="stylesheet" href="admin-dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+
+            <a href="admin-dashboard.html">
+                Dashboard
+            </a>
+<a href="admin-users.html">
+                Users
+            <a href="admin-transactions.html">
+                Transactions
+            </a>
+
+            <a href="admin-income.html">
+                Income
+            </a>
+
+            <a href="admin-expenses.html">
+                Expenses
+            </a>
+            <a href="admin-loan.html">Loans</a>
+
+            <a href="admin-categories.html">
+                Categories
+            </a>
+
+            <a href="admin-reports.html" class="active">
+                Reports
+            </a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Reports</h1>
+
+                <p>
+                    View your financial reports and summaries
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- Report Summary -->
+        <section class="summary-cards">
+
+            <div class="summary-card">
+
+                <p>Total Income</p>
+
+                <h2 id="totalIncome">
+                    Rs. 0
+                </h2>
+
+                <span>
+                    Current period
+                </span>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <p>Total Expenses</p>
+
+                <h2 id="totalExpenses">
+                    Rs. 0
+                </h2>
+
+                <span>
+                    Current period
+                </span>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <p>Net Balance</p>
+
+                <h2 id="netBalance">
+                    Rs. 0
+                </h2>
+
+                <span>
+                    Income - Expenses
+                </span>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <p>Transactions</p>
+
+                <h2 id="totalTransactions">
+                    0
+                </h2>
+
+                <span>
+                    Total records
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Report Section -->
+        <section class="transactions-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Financial Report
+                    </h2>
+
+                    <p>
+                        Monthly financial summary
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Month</th>
+
+                            <th>Income</th>
+
+                            <th>Expenses</th>
+
+                            <th>Balance</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                Current Month
+                            </td>
+
+                            <td>
+                                Rs. 0
+                            </td>
+
+                            <td>
+                                Rs. 0
+                            </td>
+
+                            <td>
+                                Rs. 0
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Future Chart Area -->
+        <section class="section-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Financial Analysis
+                    </h2>
+
+                    <p>
+                        Charts and graphs will appear here
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="chart-placeholder">
+
+                <p>
+                    Report charts will be connected
+                    to MongoDB later.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="admin-api.js"></script>
+    <script src="admin-reports.js"></script>
+
+</body>
+
+</html>

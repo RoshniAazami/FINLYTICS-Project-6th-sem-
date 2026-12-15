@@ -1,0 +1,249 @@
+/* =========================================
+   FINLYTICS
+   Premium Authentication Pages
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7f6, #e9efeb);
+    color: #26332b;
+}
+
+/* Main container */
+
+.auth-container {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Authentication box */
+
+.auth-box {
+    width: 410px;
+    max-width: 100%;
+
+    background-color: #ffffff;
+
+    padding: 40px;
+
+    border-radius: 16px;
+
+    border: 1px solid #e2e8e4;
+
+    box-shadow:
+        0 10px 30px rgba(30, 60, 45, 0.08),
+        0 2px 8px rgba(30, 60, 45, 0.05);
+
+    text-align: center;
+}
+
+/* FINLYTICS logo/name */
+
+.auth-box h1 {
+    color: #174c35;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 8px;
+}
+
+/* Page title */
+
+.auth-box h2 {
+    color: #26332b;
+
+    font-size: 24px;
+
+    font-weight: 600;
+
+    margin-bottom: 10px;
+}
+
+/* Description */
+
+.auth-box > p {
+    color: #718078;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    margin-bottom: 24px;
+}
+
+/* Form */
+
+.auth-box form {
+    text-align: left;
+}
+
+/* Labels */
+
+.auth-box label {
+    display: block;
+
+    color: #34443a;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-bottom: 7px;
+}
+
+/* Input fields */
+
+.auth-box input {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    margin-bottom: 18px;
+
+    border: 1px solid #d7dfda;
+
+    border-radius: 8px;
+
+    background-color: #fbfcfb;
+
+    color: #26332b;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+/* Input focus */
+
+.auth-box input:focus {
+    border-color: #28704e;
+
+    background-color: #ffffff;
+
+    box-shadow: 0 0 0 3px rgba(40, 112, 78, 0.10);
+}
+
+/* Main button */
+
+.auth-box button {
+    width: 100%;
+
+    padding: 13px;
+
+    margin-top: 5px;
+
+    background-color: #174c35;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.auth-box button:hover {
+    background-color: #216546;
+
+    transform: translateY(-1px);
+}
+
+/* Links */
+
+.auth-box a {
+    color: #216546;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+.auth-box a:hover {
+    text-decoration: underline;
+}
+
+/* Validation / message */
+
+#message {
+    margin-top: 15px;
+
+    margin-bottom: 15px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+/* Logout button */
+
+.logout-button {
+    background-color: #b44b4b !important;
+}
+
+.logout-button:hover {
+    background-color: #963d3d !important;
+}
+
+/* Back link */
+
+.back-link {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    color: #216546;
+
+    text-decoration: none;
+
+    font-size: 14px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+    .auth-container {
+        padding: 15px;
+    }
+
+    .auth-box {
+        padding: 30px 22px;
+    }
+
+    .auth-box h1 {
+        font-size: 27px;
+    }
+
+    .auth-box h2 {
+        font-size: 21px;
+    }
+}

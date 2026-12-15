@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Expenses</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="transactions.html">
+                Transactions
+            </a>
+
+            <a href="income.html">
+                Income
+            </a>
+
+            <a href="expenses.html" class="active">
+                Expenses
+            </a>
+            <a href="vault.html">Vault</a>
+            <a href="loan.html">
+                Loans
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="reports.html">
+                Reports
+            </a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Page Header -->
+        <header class="topbar">
+
+            <div>
+
+                <h1>Expenses</h1>
+
+                <p>
+                    Manage your expense records
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- Summary -->
+        <section class="summary-cards">
+
+            <div class="summary-card">
+
+                <p>Total Expenses</p>
+
+                <!-- Updated by expenses.js -->
+                <h2 id="totalExpenses">
+                    Rs. 0
+                </h2>
+
+                <span>This month</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Add Expense -->
+        <section class="quick-actions">
+
+            <a href="add-expenses.html"
+                class="expenses-btn">
+
+                + Add Expenses
+
+            </a>
+
+        </section>
+
+
+        <!-- Expense Table -->
+        <section class="transactions-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Expense Records</h2>
+
+                    <p>
+                        Your expense history
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Expense Records Table -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Date</th>
+
+                            <th>Description</th>
+
+                            <th>Category</th>
+
+                            <th>Amount</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <!-- Rows updated by expenses.js -->
+                    <tbody id="expenseTable">
+
+                        <tr>
+
+                            <td colspan="5">
+                                Loading expense records...
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="api.js"></script>
+    <script src="expenses.js"></script>
+
+</body>
+
+</html>

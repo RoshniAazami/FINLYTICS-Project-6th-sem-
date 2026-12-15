@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Transactions</title>
+
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="admin-users.html" >Users</a>
+
+            <a href="admin-transactions.html"class="active">Transactions</a>
+
+            <a href="admin-income.html">Income</a>
+
+            <a href="admin-expenses.html" >Expenses  </a>
+            
+            <a href="admin-loan.html">Loans</a>
+
+            <a href="admin-categories.html">Categories</a>
+
+            <a href="admin-reports.html"> Reports </a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <div class="page-header">
+
+            <div>
+                <h1>Transactions</h1>
+                <p>View all financial transactions</p>
+            </div>
+
+            <span>Administrator</span>
+
+        </div>
+
+
+        <div class="table-card">
+
+            <h2>All Transactions</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>User</th>
+                        <th>Description</th>
+                        <th>Category</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+
+                <tbody id="transactionTable">
+
+                    <tr>
+                        <td>2026-09-29</td>
+                        <td>Roshni</td>
+                        <td>Monthly Salary</td>
+                        <td>Salary</td>
+                        <td>Income</td>
+                        <td>Rs. 30,000</td>
+                    </tr>
+
+                    <tr>
+                        <td>2026-09-28</td>
+                        <td>Ram</td>
+                        <td>Grocery</td>
+                        <td>Food</td>
+                        <td>Expense</td>
+                        <td>Rs. 2,500</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+    <script src="admin-api.js"></script>
+    <script src="admin-transactions.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Admin Categories</title>
+
+    <!-- Admin CSS -->
+    <link rel="stylesheet" href="admin-dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+
+            <a href="admin-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="admin-users.html">
+                Users
+            </a>
+
+            <a href="admin-transactions.html">
+                Transactions
+            </a>
+
+            <a href="admin-income.html">
+                Income
+            </a>
+
+            <a href="admin-expenses.html">
+                Expenses
+            </a>
+
+            <a href="admin-loan.html">
+                Loans
+            </a>
+
+            <a href="admin-categories.html" class="active">
+                Categories
+            </a>
+
+            <a href="admin-reports.html">
+                Reports
+            </a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+
+            <div>
+                <h1>Category Management</h1>
+
+                <p>
+                    Monitor income and expense categories across FINLYTICS
+                </p>
+            </div>
+
+            <div class="admin-profile">
+                <span>Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- Summary Cards -->
+        <section class="summary-cards">
+
+            <div class="summary-card">
+
+                <p>Total Categories</p>
+
+                <h2 id="totalCategories">0</h2>
+
+                <span>All financial categories</span>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <p>Income Categories</p>
+
+                <h2 id="incomeCategories">0</h2>
+
+                <span>Income classification</span>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <p>Expense Categories</p>
+
+                <h2 id="expenseCategories">0</h2>
+
+                <span>Expense classification</span>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <p>Total Transactions</p>
+
+                <h2 id="totalCategoryTransactions">0</h2>
+
+                <span>Transactions by category</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Category Management -->
+        <section class="section-card transactions-card">
+
+            <div class="card-header">
+
+                <div>
+                    <h2>All Categories</h2>
+
+                    <p>
+                        View financial categories created in FINLYTICS
+                    </p>
+                </div>
+
+                <button type="button"
+                    class="income-btn"
+                    id="refreshButton">
+                    Refresh
+                </button>
+
+            </div>
+
+
+            <!-- Search -->
+            <div class="category-search">
+
+                <input
+                    type="search"
+                    id="searchCategory"
+                    placeholder="Search category name..."
+                >
+
+            </div>
+
+
+            <!-- Category Table -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Category Name</th>
+
+                            <th>Type</th>
+
+                            <th>Transactions</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="categoryTableBody">
+
+                        <tr>
+                            <td colspan="4">
+                                Loading categories...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="admin-api.js"></script>
+    <script src="admin-categories.js"></script>
+
+</body>
+
+</html>

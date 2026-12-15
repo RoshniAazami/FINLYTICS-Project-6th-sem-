@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Loans</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">FINLYTICS</div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="transactions.html">Transactions</a>
+            <a href="income.html">Income</a>
+            <a href="expenses.html">Expenses</a>
+            <a href="vault.html">Vault</a>
+            <a href="loan.html" class="active">Loans</a>
+            <a href="categories.html">Categories</a>
+            <a href="reports.html">Reports</a>
+        </nav>
+
+        <a href="logout.html" class="logout-link">Logout</a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Page Header -->
+        <header class="topbar">
+            <div>
+                <h1>Loans</h1>
+                <p>Manage your borrowed money and repayments</p>
+            </div>
+        </header>
+
+
+        <!-- Summary Cards -->
+        <section class="summary-cards three">
+
+            <div class="summary-card">
+                <p>Total Loans</p>
+                <h2 id="totalLoans">Rs. 0</h2>
+                <span>All loan records</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Remaining Amount</p>
+                <h2 id="remainingLoans">Rs. 0</h2>
+                <span>Outstanding loan balance</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Active Loans</p>
+                <h2 id="activeLoans">0</h2>
+                <span>Loans awaiting repayment</span>
+            </div>
+
+        </section>
+
+
+        <!-- Add Loan Button -->
+        <section class="quick-actions">
+            <button
+                type="button"
+                class="income-btn"
+                onclick="document.getElementById('loanFormSection').scrollIntoView({ behavior: 'smooth' })">
+                + Add Loan
+            </button>
+        </section>
+
+
+        <!-- Message -->
+        <p id="message" role="status"></p>
+
+
+        <!-- Loan Records -->
+        <section class="transactions-card">
+
+            <div class="card-header">
+                <div>
+                    <h2>All Loans</h2>
+                    <p>Your loan and repayment records</p>
+                </div>
+
+                <button type="button" class="income-btn" id="refreshButton">
+                    Refresh
+                </button>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Loan Amount</th>
+                            <th>Interest</th>
+                            <th>Total to Repay</th>
+                            <th>Remaining</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="loanTableBody">
+                        <tr>
+                            <td colspan="7">Loading loan records...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+        <!-- Add Loan Form -->
+        <section class="section-card transactions-card" id="loanFormSection">
+
+            <div class="card-header">
+                <div>
+                    <h2>Add New Loan</h2>
+                    <p>Fixed 10% interest, up to Rs. 50,000. One active loan at a time. The money goes into your vault.</p>
+                </div>
+            </div>
+
+            <form id="loanForm">
+
+                <label for="amount">Loan Amount (Rs.)</label>
+                <input type="number" id="amount" placeholder="Enter loan amount"
+                       min="1" max="50000" step="1" required>
+
+                <label for="loanPin">Transaction PIN</label>
+                <input type="password" id="loanPin" placeholder="Enter transaction PIN"
+                       required autocomplete="off">
+
+                <button type="submit" id="addLoanButton">Save Loan</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="api.js"></script>
+    <script src="loan.js"></script>
+
+</body>
+
+</html>

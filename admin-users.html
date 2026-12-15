@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FINLYTICS - Users</title>
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+
+            <a href="admin-dashboard.html">
+                Dashboard
+            </a>
+            <a href="admin-users.html" class="active">
+                Users
+            </a>
+
+            <a href="admin-transactions.html">
+                Transactions
+            </a>
+
+            <a href="admin-income.html">
+                Income
+            </a>
+
+            <a href="admin-expenses.html" >
+                Expenses
+            </a>
+            <a href="admin-loan.html">Loans</a>
+
+            <a href="admin-categories.html">
+                Categories
+            </a>
+
+            <a href="admin-reports.html">
+                Reports
+            </a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <div class="page-header">
+            <div>
+                <h1>User Management</h1>
+                <p>Manage registered FINLYTICS users</p>
+            </div>
+
+            <span>Administrator</span>
+        </div>
+
+
+        <div class="table-card">
+
+            <h2>Registered Users</h2>
+            <p>View and manage users registered in the system.</p>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="userTable">
+
+                    <tr>
+                        <td>Roshni</td>
+                        <td>roshni@example.com</td>
+                        <td>User</td>
+                        <td>Active</td>
+                        <td>
+                            <button class="view-btn">View</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Ram</td>
+                        <td>ram@example.com</td>
+                        <td>User</td>
+                        <td>Active</td>
+                        <td>
+                            <button class="view-btn">View</button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+    <script src="admin-api.js"></script>
+    <script src="admin-users.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - FINLYTICS</title>
+    <link rel="icon" href="data:,">
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f6f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .box { background: #fff; padding: 30px; border-radius: 10px; width: 320px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h2 { margin-top: 0; text-align: center; }
+        input { width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: #286547; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+        #message { margin-top: 10px; text-align: center; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Admin Login</h2>
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+        <button id="loginBtn">Login</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        const API = "http://" + location.hostname + ":5001/api";
+
+        document.getElementById("loginBtn").addEventListener("click", async () => {
+            const email = document.getElementById("email").value.trim();
+            const password = document.getElementById("password").value;
+            const message = document.getElementById("message");
+
+            message.style.color = "#c0392b";
+
+            if (!email || !password) {
+                message.textContent = "Please enter email and password.";
+                return;
+            }
+
+            try {
+                const response = await fetch(`${API}/login`, {
+                    method: "POST",
+                    credentials: "include", // lets the browser save the login cookie
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ email, password })
+                });
+
+                const data = await response.json().catch(() => ({}));
+
+                if (!response.ok) {
+                    message.textContent = data.message || "Login failed.";
+                    return;
+                }
+
+                if (data.user.role !== "ADMIN") {
+                    message.textContent = "This account is not an admin.";
+                    return;
+                }
+
+                message.style.color = "#286547";
+                message.textContent = "Login successful! Redirecting...";
+                window.location.href = "admin-dashboard.html"; // change to your real dashboard file name
+            } catch (error) {
+                message.textContent = "Cannot reach the server. Is it running on port 5001?";
+            }
+        });
+    </script>
+</body>
+</html>

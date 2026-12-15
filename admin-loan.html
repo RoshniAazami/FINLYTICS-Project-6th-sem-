@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Admin Loans</title>
+
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">FINLYTICS</div>
+
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="admin-users.html">Users</a>
+            <a href="admin-transactions.html">Transactions</a>
+            <a href="admin-income.html">Income</a>
+            <a href="admin-expenses.html">Expenses</a>
+            <a href="admin-loan.html" class="active">Loans</a>
+            <a href="admin-categories.html">Categories</a>
+            <a href="admin-reports.html">Reports</a>
+        </nav>
+
+        <a href="logout.html" class="logout-link">Logout</a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+            <div>
+                <h1>Loan Management</h1>
+                <p>Monitor and manage loan records across FINLYTICS</p>
+            </div>
+
+            <div class="admin-profile">
+                <span>Administrator</span>
+            </div>
+        </header>
+
+
+        <!-- Summary Cards -->
+        <section class="summary-cards three">
+
+            <div class="summary-card">
+                <p>Total Loans</p>
+                <h2 id="totalLoans">Rs. 0</h2>
+                <span>Total loan amount issued</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Outstanding Amount</p>
+                <h2 id="remainingLoans">Rs. 0</h2>
+                <span>Total remaining loan balance</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Active Loans</p>
+                <h2 id="activeLoans">0</h2>
+                <span>Loans awaiting repayment</span>
+            </div>
+
+        </section>
+
+
+        <!-- Message -->
+        <p id="message" role="status"></p>
+
+
+        <!-- All Loans -->
+        <section class="section-card transactions-card">
+
+            <div class="card-header">
+
+                <div>
+                    <h2>All User Loans</h2>
+                    <p>View loan and repayment records of registered users</p>
+                </div>
+
+                <button type="button" class="income-btn" id="refreshButton">
+                    Refresh
+                </button>
+
+            </div>
+
+
+            <!-- Search -->
+            <div class="loan-search">
+                <input
+                    type="search"
+                    id="searchLoan"
+                    placeholder="Search by user name or email..."
+                >
+            </div>
+
+
+            <!-- Loan Table -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>User</th>
+                            <th>Date</th>
+                            <th>Loan Amount</th>
+                            <th>Interest</th>
+                            <th>Total Repayment</th>
+                            <th>Remaining</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="loanTableBody">
+
+                        <tr>
+                            <td colspan="7">Loading loan records...</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="admin-api.js"></script>
+    <script src="admin-loan.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Income</title>
+
+    <link rel="stylesheet" href="admin-dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+
+                <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+
+            <a href="admin-dashboard.html">Dashboard</a>
+
+            <a href="admin-users.html">Users</a>
+
+            <a href="admin-transactions.html">Transactions</a>
+
+            <a href="admin-income.html" class="active">Income</a>
+
+            <a href="admin-expenses.html">Expenses</a>
+             <a href="admin-loan.html">    Loans</a>
+
+            <a href="admin-categories.html">Categories</a>
+
+            <a href="admin-reports.html">Reports</a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">Logout</a>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <!-- PAGE HEADER -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>Income</h1>
+
+                <p>View income records from all users</p>
+
+            </div>
+
+            <div class="admin-profile">
+                Administrator
+            </div>
+
+        </div>
+
+
+        <!-- TOTAL INCOME CARD -->
+
+        <div class="section-card" style="max-width: 305px; margin-bottom: 24px;">
+
+            <p>Total System Income</p>
+
+            <h2 id="totalIncome">Rs. 0</h2>
+
+            <span>Total income recorded by all users</span>
+
+        </div>
+
+
+        <!-- INCOME RECORDS -->
+
+        <div class="section-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Income Records</h2>
+
+                    <p>Income history from all users</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>User</th>
+                            <th>Date</th>
+                            <th>Category</th>
+                            <th>Description</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="incomeTable">
+
+                        <tr>
+
+                            <td>--</td>
+
+                            <td>--</td>
+
+                            <td>No income records yet</td>
+
+                            <td>--</td>
+
+                            <td>Rs. 0</td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+    <script src="admin-api.js"></script>
+    <script src="admin-income.js"></script>
+
+</body>
+
+</html>

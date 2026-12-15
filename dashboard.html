@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">FINLYTICS</div>
+
+        <nav>
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="transactions.html">Transactions</a>
+            <a href="income.html">Income</a>
+            <a href="expenses.html">Expenses</a>
+            <a href="vault.html">Vault</a>
+            <a href="loan.html">Loans</a>
+            <a href="categories.html">Categories</a>
+            <a href="reports.html">Reports</a>
+        </nav>
+
+        <a href="logout.html" class="logout-link">Logout</a>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Manage and track your finances</p>
+            </div>
+
+            <div class="user-area">
+                
+                <span id="welcomeUser">Welcome, User</span>
+            </div>
+        </header>
+
+
+        <!-- QUICK ACTIONS -->
+        <section class="quick-actions">
+            <a href="add-transactions.html" class="transactions-btn">+ Add Transaction</a>
+            <a href="add-income.html" class="income-btn">+ Add Income</a>
+            <a href="add-expenses.html" class="expenses-btn">+ Add Expenses</a>
+            <a href="loan.html" class="loan-btn">+ Add Loan</a>
+        </section>
+
+
+        <!-- FINANCIAL CARDS -->
+        <section class="summary-cards">
+
+            <div class="summary-card">
+                <p>Total Income</p>
+                <h2 id="totalIncome">Rs. 0</h2>
+                <span>This month</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Total Expenses</p>
+                <h2 id="totalExpenses">Rs. 0</h2>
+                <span>This month</span>
+            </div>
+
+
+            <div class="summary-card">
+                <p>Loan Balance</p>
+                <h2 id="loanBalance">Rs. 0</h2>
+                <span>Outstanding loans</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Transactions</p>
+                <h2 id="transactionCount">0</h2>
+                <span>Total records</span>
+            </div>
+            <div class="summary-card">
+                <p>Net Balance</p>
+                <h2 id="netBalance">Rs. 0</h2>
+                <span>Income - Expenses</span>
+            </div>
+
+        </section>
+
+
+        <!-- CHART SECTION -->
+        <section class="charts">
+
+            <div class="chart-card">
+
+                <div class="card-header">
+
+                    <h2>Income, Expenses  &amp; Loans</h2>
+
+                    <select id="monthSelect">
+                        <option>January</option>
+                        <option>February</option>
+                        <option>March</option>
+                        <option>April</option>
+                        <option>May</option>
+                        <option>June</option>
+                        <option>July</option>
+                        <option>August</option>
+                        <option>September</option>
+                        <option>October</option>
+                        <option>November</option>
+                        <option>December</option>
+                    </select>
+
+                </div>
+
+                <div class="chart-placeholder">
+                    <div class="bar income-bar" id="incomeBar">Income</div>
+                    <div class="bar expense-bar" id="expenseBar">Expense</div>
+                    <div class="bar expense-bar" id="loanBar">Loan</div>
+                </div>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <div class="card-header">
+                    <h2>Expense Categories</h2>
+                </div>
+
+                <div class="category-chart">
+
+                    <div class="category-item">
+                        <span>Food</span>
+                        <div class="progress"><div class="progress-fill" style="width: 70%;"></div></div>
+                        <span>70%</span>
+                    </div>
+
+                    <div class="category-item">
+                        <span>Travel</span>
+                        <div class="progress"><div class="progress-fill" style="width: 45%;"></div></div>
+                        <span>45%</span>
+                    </div>
+
+                    <div class="category-item">
+                        <span>Bills</span>
+                        <div class="progress"><div class="progress-fill" style="width: 55%;"></div></div>
+                        <span>55%</span>
+                    </div>
+
+                    <div class="category-item">
+                        <span>Shopping</span>
+                        <div class="progress"><div class="progress-fill" style="width: 30%;"></div></div>
+                        <span>30%</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECENT TRANSACTIONS -->
+        <section class="transactions-card">
+
+            <div class="card-header">
+                <h2>Recent Transactions</h2>
+                <a href="transactions.html">View All</a>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Description</th>
+                            <th>Category</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="transactionTable">
+                        <tr>
+                            <td>--</td>
+                            <td>No transactions yet</td>
+                            <td>--</td>
+                            <td>--</td>
+                            <td>Rs. 0</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="api.js"></script>
+    <script src="dashboard.js"></script>
+     <script src="charts.js"></script>
+</body>
+
+</html>

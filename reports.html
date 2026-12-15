@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>FINLYTICS - Reports</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            FINLYTICS
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="transactions.html">
+                Transactions
+            </a>
+
+            <a href="income.html">
+                Income
+            </a>
+
+            <a href="expenses.html">
+                Expenses
+            </a>
+             <a href="vault.html">Vault</a>
+             <a href="loan.html">
+                Loans
+            </a>
+
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="reports.html" class="active">
+                Reports
+            </a>
+
+        </nav>
+
+        <a href="logout.html" class="logout-link">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Page Header -->
+        <header class="topbar">
+
+            <div>
+
+                <h1>Reports</h1>
+
+                <p>
+                    View your financial reports and summaries
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- Report Summary Cards -->
+        <section class="summary-cards">
+
+            <!-- Total Income -->
+            <div class="summary-card">
+
+                <p>Total Income</p>
+
+                <h2 id="totalIncome">Rs. 0</h2>
+
+                <span>Current month</span>
+
+            </div>
+
+
+            <!-- Total Expenses -->
+            <div class="summary-card">
+
+                <p>Total Expenses</p>
+
+                <h2 id="totalExpenses">Rs. 0</h2>
+
+                <span>Current month</span>
+
+            </div>
+
+
+            <!-- Net Balance -->
+            <div class="summary-card">
+
+                <p>Net Balance</p>
+
+                <h2 id="netBalance">Rs. 0</h2>
+
+                <span>Income - Expenses</span>
+
+            </div>
+
+
+            <!-- Total Transactions -->
+            <div class="summary-card">
+
+                <p>Transactions</p>
+
+                <h2 id="totalTransactions">0</h2>
+
+                <span>Total records</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Monthly Financial Report -->
+        <section class="transactions-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Financial Report</h2>
+
+                    <p>
+                        Monthly financial summary
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Report Table -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Month</th>
+
+                            <th>Income</th>
+
+                            <th>Expenses</th>
+
+                            <th>Balance</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <!-- JavaScript will display monthly reports here -->
+                    <tbody id="monthlyReportBody">
+
+                        <tr>
+
+                            <td colspan="4">
+                                Loading report...
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Financial Analysis Section -->
+        <section class="section-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>Financial Analysis</h2>
+
+                    <p>
+                        Charts and graphs for financial analysis
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Chart Placeholder -->
+            <div class="chart-placeholder">
+
+                <p>
+                    Financial charts will be available
+                    when chart functionality is implemented.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Reports JavaScript -->
+    <script src="api.js"></script>
+    <script src="reports.js"></script>
+
+</body>
+
+</html>
